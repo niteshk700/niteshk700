@@ -13,9 +13,7 @@
 
 ## Research Profile
 
-I am a Computer Science & Engineering postgraduate researcher pursuing my **M.Tech in CSE** at RD Engineering College (Dr. A.P.J. Abdul Kalam Technical University), following a **B.Tech in CSE** from NITRA Technical Campus, Ghaziabad. In June 2026, I qualified **UGC-NET in Computer Science & Applications (92.58 Percentile)** for **Assistant Professor** and **Ph.D. admission**.
-
-Alongside my graduate studies, I serve as **Assistant Programmer & Student Project Coordinator** at **NITRA Technical Campus** (Ministry of Textiles, Govt. of India), where I conduct laboratory instruction, mentor undergraduate engineering projects, and build institutional software platforms. My ongoing M.Tech research explores **Edge AI and Embedded Machine Learning** *(manuscript currently under peer review)*.
+I am a Computer Science & Engineering postgraduate researcher pursuing my **Full-Time M.Tech in CSE** at RD Engineering College (Dr. A.P.J. Abdul Kalam Technical University), following a **B.Tech in CSE** from NITRA Technical Campus, Ghaziabad. In June 2026, I qualified **UGC-NET in Computer Science & Applications (92.58 Percentile)** for **Assistant Professor** and **Ph.D. admission**. My ongoing M.Tech research explores **Edge AI and Embedded Machine Learning** *(manuscript currently under peer review)*.
 
 ---
 
@@ -65,7 +63,6 @@ Alongside my graduate studies, I serve as **Assistant Programmer & Student Proje
 
 ## Academic & Professional Experience
 
-- **Assistant Programmer & Student Project Coordinator** — NITRA Technical Campus, Ghaziabad *(July 2025 – Present)*
 - **Founder & Former CEO** — SarNit Infotech Pvt. Ltd. *(2025 – Dec 2026, stepped down from executive duties to focus on M.Tech research & Ph.D. admissions)*
 - **Software Developer** — Innobitsystems, Noida *(Nov 2024 – June 2025)*
 - **AI Content & Curriculum Intern** — Adobe & De Pedagogics, Noida *(Apr 2024 – Oct 2024)*

@@ -66,10 +66,10 @@ Alongside my graduate studies, I serve as **Assistant Programmer & Student Proje
 ## Academic & Professional Experience
 
 - **Assistant Programmer & Student Project Coordinator** — NITRA Technical Campus, Ghaziabad *(July 2025 – Present)*
-- **Non-Executive Advisor & Board Director (Former CEO)** — SarNit Infotech Pvt. Ltd. *(Dec 2026 – Present; CEO: 2025 – Dec 2026, stepped down from executive duties to focus on doctoral research & teaching)*
+- **Founder & Former CEO** — SarNit Infotech Pvt. Ltd. *(2025 – Dec 2026, stepped down from executive duties to focus on M.Tech research & Ph.D. admissions)*
 - **Software Developer** — Innobitsystems, Noida *(Nov 2024 – June 2025)*
 - **AI Content & Curriculum Intern** — Adobe & De Pedagogics, Noida *(Apr 2024 – Oct 2024)*
-- **Independent Software & IoT Developer** — Freelance Practice *(June 2022 – Present)*
+- **Independent Software & IoT Developer** — Freelance Practice *(June 2022 – June 2025)*
 
 ---
 

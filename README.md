@@ -81,7 +81,6 @@ I am a Computer Science & Engineering postgraduate researcher pursuing my **Full
 
 ## Awards & Recognition
 
-- **Employee of the Year Award (2025–26)** — Northern India Textile Research Association (NITRA), Ministry of Textiles, Govt. of India *(Sept 2026)*
 - **2nd Prize — Golden Jubilee Logo Design Competition** — NITRA Technical Campus, Ghaziabad *(Apr 2024)*
 - **Appreciation Letter — Live Web Project** — Friend's Computer, Ghaziabad *(Mar 2024)*
 - **Director's Letter of Appreciation (Project Excellence)** — NITRA Technical Campus, Ghaziabad *(Jan 2024)*

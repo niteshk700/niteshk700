@@ -5,6 +5,7 @@
 
 [![Academic Website](https://img.shields.io/badge/Website-nitesh.yourdev.in-142B4A?style=flat-square)](https://nitesh.yourdev.in)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-2563EB?style=flat-square&logo=googlescholar)](https://scholar.google.com/citations?user=TnQZsqkAAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--6204--0845-A6CE39?style=flat-square&logo=orcid)](https://orcid.org/0009-0009-6204-0845)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-niteshk700-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/niteshk700)
 [![Academic CV](https://img.shields.io/badge/Academic%20CV-PDF-142B4A?style=flat-square)](https://nitesh.yourdev.in/Nitesh_Kumar_ATS_Resume.pdf)
 
@@ -95,5 +96,6 @@ Alongside my graduate studies, I serve as **Assistant Programmer & Student Proje
 - **Email:** [niteshkumar.gkp@gmail.com](mailto:niteshkumar.gkp@gmail.com)
 - **Academic Website:** [nitesh.yourdev.in](https://nitesh.yourdev.in)
 - **Google Scholar:** [scholar.google.com/citations?user=TnQZsqkAAAAJ](https://scholar.google.com/citations?user=TnQZsqkAAAAJ)
+- **ORCID:** [0009-0009-6204-0845](https://orcid.org/0009-0009-6204-0845)
 - **LinkedIn:** [linkedin.com/in/niteshk700](https://linkedin.com/in/niteshk700)
 - **Academic CV:** [Download PDF](https://nitesh.yourdev.in/Nitesh_Kumar_ATS_Resume.pdf) | [Download DOCX](https://nitesh.yourdev.in/Nitesh_Kumar_Academic_CV.docx)

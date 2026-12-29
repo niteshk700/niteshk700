@@ -46,7 +46,8 @@ I am a Computer Science & Engineering postgraduate researcher pursuing my **Full
 
 ## Selected Research & Academic Projects
 
-- **Edge AI & Embedded Machine Learning (Ongoing M.Tech Research):** Investigating efficient deployment of machine learning models on resource-constrained embedded hardware *(manuscript under peer review)*.
+- **[TinyML BenchLab (Open-Source, MIT — v1.1.0)](https://github.com/niteshk700/TinyML-BenchLab):** Cross-platform desktop hardware-in-the-loop benchmarking framework for quantized TinyML models on **ESP32** and **ESP8266** microcontrollers. Features strict USB enumeration & auto-ID, PlatformIO firmware flashing, dynamic single-batch `RUN:<N>` high-trial capture (up to 1M trials), SHA-256 dataset provenance, SQLite raw-trial storage, non-destructive IQR outlier flagging, and one-click PDF/XLSX/CSV/JSON/ZIP reproducibility bundles. Live single-batch benchmarks (`n = 300`/model) show **4.69–4.99×** ESP32 (240 MHz) speedup over ESP8266 (80 MHz) with exact byte-level heap/arena validation.
+- **Edge AI & Embedded Machine Learning (Ongoing M.Tech Research):** Reproducible benchmarking and deployment feasibility of quantized TinyML models on ESP32 and ESP8266 microcontrollers *(IEEE conference manuscript under review)*.
 - **AI-Based Solar Energy Generation Prediction Dashboard (2026):** ML forecasting and solar performance analytics dashboard (*JIEEE*, Sept 2026).
 - **Smart Milk Pan — IoT-Based Automation System (B.Tech Dissertation, 2024–2025):** Prototyped on **Arduino Nano** and deployed on **ESP8266 NodeMCU** with a waterproof **DS18B20** 1-Wire temperature probe (±0.5°C), **Relay Module**, Embedded **C/C++** firmware, and an on-chip **HTTP web server** for automated boil-over prevention (*IJIRT*, May 2025).
 - **Predictive AI & Drone-Based Urban Traffic Intelligence (2025–2026):** Predictive AI and aerial traffic monitoring concepts presented at *ICTDISBP 2026* and *ACET-2025*.
